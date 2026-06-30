@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>List your business — Milan Expat Hub</title>
+<meta name="description" content="Get listed on Milan Expat Hub and reach expats actively looking for your services.">
+<meta property="og:title" content="List your business — Milan Expat Hub">
+<meta property="og:description" content="Get listed on Milan Expat Hub and reach expats actively looking for your services.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://milanexpathub.netlify.app/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="logo"><span class="mark"></span> Milan Expat Hub</a>
+    <nav class="nav-links">
+      <a href="index.html#categories">Browse categories</a>
+      <a href="index.html#how-it-works">How it works</a>
+      <a href="index.html#guides">Guides</a>
+    </nav>
+    <a href="for-professionals.html" class="btn btn-ghost">List your business</a>
+  </div>
+</header>
+
+<section class="hero" style="padding-bottom:40px;">
+  <div class="container" style="max-width:720px;">
+    <span class="eyebrow">For professionals</span>
+    <h1 style="margin-bottom:18px;">Get found by expats who are <em>already looking</em> for what you do.</h1>
+    <p class="lead">Milan Expat Hub is a curated directory — every listing is reviewed, so the people who reach out already trust you.</p>
+  </div>
+</section>
+
+<section class="section" style="background:white; padding-top:24px;">
+  <div class="container">
+    <div class="steps">
+      <div class="step">
+        <div class="step-marker">01</div>
+        <h3>Apply for a listing</h3>
+        <p>Send a few details about your practice. We review every listing before it goes live.</p>
+      </div>
+      <div class="step">
+        <div class="step-marker">02</div>
+        <h3>Get your free trial period</h3>
+        <p>New listings start with a free trial so you can see the leads before paying anything.</p>
+      </div>
+      <div class="step">
+        <div class="step-marker">03</div>
+        <h3>Receive requests directly</h3>
+        <p>Leads land in your inbox. You handle the conversation — we don't take a cut.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container" style="max-width:560px;">
+    <div class="section-head" style="text-align:left;">
+      <span class="eyebrow">Apply</span>
+      <h2>Tell us about your business</h2>
+    </div>
+    <div class="form-card" style="max-width:none;">
+      <!-- Formspree integration: replace YOUR_FORM_ID with your real endpoint -->
+      <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <input type="hidden" name="_subject" value="New professional listing application">
+
+        <div class="form-group">
+          <label for="business">Business name</label>
+          <input type="text" id="business" name="business" required>
+        </div>
+        <div class="form-group">
+          <label for="category">Category</label>
+          <select id="category" name="category">
+            <option>Tax &amp; accounting</option>
+            <option>Immigration &amp; visas</option>
+            <option>Relocation &amp; housing</option>
+            <option>Italian schools</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="contact-email">Your email</label>
+          <input type="email" id="contact-email" name="email" required>
+        </div>
+        <div class="form-group">
+          <label for="website">Website (if any)</label>
+          <input type="url" id="website" name="website">
+        </div>
+        <div class="form-group">
+          <label for="languages">Languages spoken</label>
+          <input type="text" id="languages" name="languages" placeholder="e.g. English, Italian, Spanish">
+        </div>
+        <button type="submit" class="btn btn-accent" style="width:100%; justify-content:center;">Apply for a listing</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-bottom">© 2026 Milan Expat Hub. All listings reviewed independently — not a sponsored ranking. · <a href="privacy.html">Privacy Policy</a></div>
+  </div>
+</footer>
+
+</body>
+</html>
